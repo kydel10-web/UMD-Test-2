@@ -76,7 +76,7 @@ const PROJECTS = [
     year: "Spring 2026",
     images: [
       "/images/padiglione-tesserae-structure.png",
-      "/images/padiglione-plan-view-v2.png"
+      "/images/padiglione-plan-view-v4.png"
     ],
     imageTypes: ["Tesserae Structure", "Plan View"],
     description: "TBD",
