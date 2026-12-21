@@ -37,9 +37,10 @@ const PROJECTS = [
     images: [
       "/images/padiglione-tesserae-structure.png",
       "/images/padiglione-plan-view-v4.png",
-      "/images/padiglione-longitudinal-section.png"
+      "/images/padiglione-longitudinal-section.png",
+      "/images/padiglione-locchio-perspective.png"
     ],
-    imageTypes: ["Tesserae Structure", "Plan View", "Longitudinal Section"],
+    imageTypes: ["Tesserae Structure", "Plan View", "Longitudinal Section", "L'Occhio Perspective"],
     description: "The Padiglione Tessera is composed of hexagonal units from the Urobatis Halleri Species that spiral inward. Each unit forms rigid clusters that are joined through flexible fibers between natural tesserae. In Rhino and Grasshopper, the tesserae were generated as a single tile, arrayed into a pattern, and morphed onto the surface.",
     specs: [
       { label: "Location", value: "College Park, MD" },
