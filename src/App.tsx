@@ -560,7 +560,7 @@ function Artwork() {
   );
 }
 
-function Sketches() {
+function Explorations() {
   const placeholders = Array.from({ length: 9 });
 
   return (
@@ -574,7 +574,7 @@ function Sketches() {
 
         <div className="mb-16">
           <span className="text-xs uppercase tracking-[0.3em] text-muted mb-4 block">Selected Works</span>
-          <h1 className="text-5xl md:text-7xl font-serif italic">Sketches</h1>
+          <h1 className="text-5xl md:text-7xl font-serif italic">Explorations</h1>
         </div>
 
         <SketchGallery />
@@ -655,7 +655,7 @@ function LandingPage() {
         <div className="hidden md:flex gap-12 text-xs uppercase tracking-[0.2em]" style={navOnDark && !scrolled ? { textShadow: "0 1px 8px rgba(0,0,0,0.8)" } : undefined}>
           <a href="#about" className="hover:text-accent transition-colors">About</a>
           <a href="#work" className="hover:text-accent transition-colors">Work</a>
-          <Link to="/explorations" className="hover:text-accent transition-colors">Sketches</Link>
+          <Link to="/explorations" className="hover:text-accent transition-colors">Explorations</Link>
           <Link to="/artwork" className="hover:text-accent transition-colors">Artwork</Link>
           <Link to="/resume" className="hover:text-accent transition-colors">Resume</Link>
           <a href="#contact" className="hover:text-accent transition-colors">Contact</a>
@@ -678,7 +678,7 @@ function LandingPage() {
         >
           <a href="#work" onClick={() => setIsMenuOpen(false)}>Work</a>
           <a href="#about" onClick={() => setIsMenuOpen(false)}>About</a>
-          <Link to="/explorations" onClick={() => setIsMenuOpen(false)}>Sketches</Link>
+          <Link to="/explorations" onClick={() => setIsMenuOpen(false)}>Explorations</Link>
           <Link to="/artwork" onClick={() => setIsMenuOpen(false)}>Artwork</Link>
           <Link to="/resume" onClick={() => setIsMenuOpen(false)}>Resume</Link>
           <a href="#contact" onClick={() => setIsMenuOpen(false)}>Contact</a>
@@ -899,7 +899,7 @@ export default function App() {
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<LandingPage />} />
-        <Route path="/explorations" element={<Sketches />} />
+        <Route path="/explorations" element={<Explorations />} />
         <Route path="/artwork" element={<Artwork />} />
         <Route path="/resume" element={<Resume />} />
       </Routes>
