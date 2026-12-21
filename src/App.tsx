@@ -75,7 +75,7 @@ const PROJECTS = [
     category: "Architecture",
     year: "Spring 2026",
     images: ["/images/padiglione-tessera-1.png"],
-    imageTypes: ["TBD"],
+    imageTypes: ["Pavilion"],
     description: "TBD",
     specs: [
       { label: "Location", value: "College Park, MD" },
