@@ -426,11 +426,29 @@ function Resume() {
 }
 
 
-const SKETCHES = [
-  { src: "/images/mondrian-painting.png", title: "Coil Corrector — Painting" },
-  { src: "/images/mondrian-exploded-axon-new.png", title: "Coil Corrector — Exploded Axonometric" },
-  { src: "/images/mondrian-physical-model.png", title: "Coil Corrector — Physical Model" },
-  { src: "/images/mondrian-technical.png", title: "Coil Corrector — Plans" },
+const SKETCHES: { src: string; title: string }[] = [];
+
+const EXPLORATIONS: Project[] = [
+  {
+    id: 1,
+    title: "Coil Corrector",
+    category: "Object Study",
+    year: "Spring 2024",
+    images: [
+      "/images/mondrian-painting.png",
+      "/images/mondrian-exploded-axon-new.png",
+      "/images/mondrian-physical-model.png",
+      "/images/mondrian-technical.png"
+    ],
+    imageTypes: ["Painting", "Exploded Axonometric", "Physical Model", "Plans"],
+    description: "Piet Mondrian was a Dutch artist who contributed to geometric abstraction using lines and colored quadrilaterals during the De Stijl movement. The Coil Corrector explores what exists beyond a 2D gut grid through a tectonic system of core, shelves, and interlocking. The Coil Corrector uses colored spaces to represent the internal organs within the human body. The asymmetrical balance weighted heavily on the left side highlights an intestinal malrotation of the organs.",
+    specs: [
+      { label: "Location", value: "College Park, MD" },
+      { label: "Type", value: "Object Study" },
+      { label: "Materials", value: "Chipboard, Dowels" },
+      { label: "Year", value: "Spring 2024" }
+    ]
+  }
 ];
 
 function SketchGallery() {
@@ -541,7 +559,7 @@ function Artwork() {
 }
 
 function Exploration() {
-  const placeholders = Array.from({ length: 9 });
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
   return (
     <div className="min-h-screen bg-white py-24 px-6 md:px-24">
@@ -557,7 +575,15 @@ function Exploration() {
           <h1 className="text-5xl md:text-7xl font-serif italic">Exploration</h1>
         </div>
 
-        <SketchGallery />
+        <div className="grid grid-cols-1 gap-x-12 gap-y-32">
+          {EXPLORATIONS.map((project, index) => (
+            <ProjectCard key={project.id} project={project} index={index} onOpen={setSelectedProject} />
+          ))}
+        </div>
+
+        <AnimatePresence>
+          {selectedProject && <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />}
+        </AnimatePresence>
       </div>
     </div>
   );
