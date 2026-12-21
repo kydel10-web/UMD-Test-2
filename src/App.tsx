@@ -69,26 +69,6 @@ const PROJECTS = [
       { label: "Year", value: "Fall 2024" }
     ]
   },
-  {
-    id: 4,
-    title: "Coil Corrector",
-    category: "Object Design",
-    year: "Spring 2024",
-    images: [
-      "/images/mondrian-painting.png",
-      "/images/mondrian-exploded-axon-new.png",
-      "/images/mondrian-physical-model.png",
-      "/images/mondrian-technical.png"
-    ],
-    imageTypes: ["Painting", "Exploded Axonometric", "Physical Model", "Plans"],
-    description: "Piet Mondrian was a Dutch artist who contributed to geometric abstraction using lines and colored quadrilaterals during the De Stijl movement. The Coil Corrector explores what exists beyond a 2D gut grid through a tectonic system of core, shelves, and interlocking. The Coil Corrector uses colored spaces to represent the internal organs within the human body. The asymmetrical balance weighted heavily on the left side highlights an intestinal malrotation of the organs.",
-    specs: [
-      { label: "Location", value: "College Park, MD" },
-      { label: "Type", value: "Painting" },
-      { label: "Materials", value: "Chipboard, Dowels" },
-      { label: "Year", value: "Spring 2024" }
-    ]
-  }
 ];
 
 type Project = typeof PROJECTS[0];
@@ -446,7 +426,12 @@ function Resume() {
 }
 
 
-const SKETCHES: { src: string; title: string }[] = [];
+const SKETCHES = [
+  { src: "/images/mondrian-painting.png", title: "Coil Corrector — Painting" },
+  { src: "/images/mondrian-exploded-axon-new.png", title: "Coil Corrector — Exploded Axonometric" },
+  { src: "/images/mondrian-physical-model.png", title: "Coil Corrector — Physical Model" },
+  { src: "/images/mondrian-technical.png", title: "Coil Corrector — Plans" },
+];
 
 function SketchGallery() {
   const [selected, setSelected] = useState<{ src: string; title: string } | null>(null);
