@@ -69,6 +69,21 @@ const PROJECTS = [
       { label: "Year", value: "Fall 2024" }
     ]
   },
+  {
+    id: 4,
+    title: "Padiglione Tessera",
+    category: "Architecture",
+    year: "Spring 2026",
+    images: ["/images/padiglione-tessera-1.png"],
+    imageTypes: ["TBD"],
+    description: "TBD",
+    specs: [
+      { label: "Location", value: "College Park, MD" },
+      { label: "Type", value: "Pavilion" },
+      { label: "Materials", value: "PLA 3D Print and Chipboard" },
+      { label: "Year", value: "Spring 2026" }
+    ]
+  },
 ];
 
 type Project = typeof PROJECTS[0];
