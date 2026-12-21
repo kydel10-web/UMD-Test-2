@@ -446,12 +446,7 @@ function Resume() {
 }
 
 
-const SKETCHES = [
-  { src: "/images/sketch-before-axon.png", title: "Axonometric" },
-  { src: "/images/sketch-boromini.png", title: "Boromini Sketch" },
-  { src: "/images/sketch-cenograph.png", title: "Cenograph Sketch" },
-  { src: "/images/sketch-planter.png", title: "Planter Sketch" },
-];
+const SKETCHES: { src: string; title: string }[] = [];
 
 function SketchGallery() {
   const [selected, setSelected] = useState<{ src: string; title: string } | null>(null);
