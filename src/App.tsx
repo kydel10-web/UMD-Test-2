@@ -10,26 +10,6 @@ import { BrowserRouter as Router, Routes, Route, Link, useLocation } from "react
 
 const PROJECTS = [
   {
-    id: 1,
-    title: "Jackson Family Retreat Home",
-    category: "Residential",
-    year: "Fall 2025",
-    images: [
-      "/images/jackson-elevation-fixed.png",
-      "/images/jackson-transverse-polish.png",
-      "/images/jackson-parti-diagram.png",
-      "/images/jackson-floor-plans.png"
-    ],
-    imageTypes: ["Precedent Study", "Transverse Section", "Massing Diagram", "Floor Plans"],
-    description: "The Jackson Family Retreat Home consists of a series of connected volumes that balance open and secluded spaces through transparency and material variation. The home is composed of three volumes being the perpendicular wing with the bedroom spaces and living room space, the front copper screen wall, and the vertical circulation defined by concrete walls. The front copper linear form runs parallel to the Canyon and serves as the building's datum used to ground the composition while highlighting the relationship of the masses.",
-    specs: [
-      { label: "Location", value: "Big Sur, CA" },
-      { label: "Type", value: "Precedent Study" },
-      { label: "Area", value: "2500 ft²" },
-      { label: "Year", value: "Fall 2025" }
-    ]
-  },
-  {
     id: 4,
     title: "Padiglione Tessera",
     category: "Architecture",
@@ -47,6 +27,26 @@ const PROJECTS = [
       { label: "Type", value: "Pavilion" },
       { label: "Materials", value: "PLA 3D Print and Chipboard" },
       { label: "Year", value: "Spring 2026" }
+    ]
+  },
+  {
+    id: 1,
+    title: "Jackson Family Retreat Home",
+    category: "Residential",
+    year: "Fall 2025",
+    images: [
+      "/images/jackson-elevation-fixed.png",
+      "/images/jackson-transverse-polish.png",
+      "/images/jackson-parti-diagram.png",
+      "/images/jackson-floor-plans.png"
+    ],
+    imageTypes: ["Precedent Study", "Transverse Section", "Massing Diagram", "Floor Plans"],
+    description: "The Jackson Family Retreat Home consists of a series of connected volumes that balance open and secluded spaces through transparency and material variation. The home is composed of three volumes being the perpendicular wing with the bedroom spaces and living room space, the front copper screen wall, and the vertical circulation defined by concrete walls. The front copper linear form runs parallel to the Canyon and serves as the building's datum used to ground the composition while highlighting the relationship of the masses.",
+    specs: [
+      { label: "Location", value: "Big Sur, CA" },
+      { label: "Type", value: "Precedent Study" },
+      { label: "Area", value: "2500 ft²" },
+      { label: "Year", value: "Fall 2025" }
     ]
   },
   {
