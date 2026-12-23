@@ -812,7 +812,7 @@ function LandingPage() {
                   I am an emerging architect who designs with purpose and structure. My work explores how geometry, material, and light can shape meaningful experiences.
                 </p>
                 <p>
-                  I value intentional, innovative, and high-performance design. My approach blends conceptual exploration with digital fabrication to translate ideas into building systems that are both expressive and pragmatic. I intend on becoming a Licensed Architect in Maryland, Virginia, and Washington D.C. and obtain my LEED Green Associate and LEED BD+C certifications to design buildings that are efficient and environmentally impactful.
+                  I value intentional, innovative, and high-performance design. My approach blends conceptual exploration with digital fabrication to translate ideas into building systems that are both expressive and pragmatic. I intend to become a Licensed Architect in Maryland, Virginia, and Washington D.C. and to earn my LEED Green Associate and LEED BD+C certifications to design buildings that are efficient and sustainable.
                 </p>
               </div>
 
