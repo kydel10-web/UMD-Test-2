@@ -357,7 +357,7 @@ function Resume() {
           <section className="mb-16">
             <h2 className="text-xs uppercase tracking-[0.3em] font-semibold mb-8 border-b border-border pb-2">Profile</h2>
             <p className="text-muted leading-relaxed text-lg">
-              Recent graduate from the University of Maryland with a Bachelors in Architecture and Minor in Construction Project Management. Experienced in managing project documentation and adept in utilizing design software. An effective team collaborator with strong analytical skills demonstrated through both volunteer and professional roles.
+              Recent graduate from the University of Maryland with a Bachelor of Arts in Architecture and a Minor in Construction Project Management. Experienced in managing project documentation and adept in utilizing design software. An effective team collaborator with strong analytical skills demonstrated through both volunteer and professional roles.
             </p>
           </section>
 
@@ -399,7 +399,7 @@ function Resume() {
               <div className="space-y-6">
                 <div>
                   <h3 className="text-lg font-serif italic">University of Maryland</h3>
-                  <p className="text-xs text-muted uppercase tracking-widest">Bachelor of Architecture</p>
+                  <p className="text-xs text-muted uppercase tracking-widest">B.A. Architecture</p>
                   <p className="text-xs text-muted mt-1">GPA 3.55</p>
                 </div>
                 <div>
@@ -820,7 +820,7 @@ function LandingPage() {
                 <div>
                   <h4 className="text-xs uppercase tracking-widest font-semibold mb-4">Education</h4>
                   <ul className="text-sm space-y-2 text-muted">
-                    <li>Bachelor of Architecture, University of Maryland</li>
+                    <li>Bachelor of Arts in Architecture, University of Maryland</li>
                     <li>Construction Project Management Minor, University of Maryland</li>
                   </ul>
                 </div>
