@@ -643,6 +643,7 @@ function LandingPage() {
   const [logoOnDark, setLogoOnDark] = useState(false);
   const containerRef = useRef(null);
   const expertiseRef = useRef<HTMLElement>(null);
+  const navLinksRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -650,13 +651,17 @@ function LandingPage() {
       let overExpertise = false;
       if (expertiseRef.current) {
         const rect = expertiseRef.current.getBoundingClientRect();
-        overExpertise = rect.top < 100 && rect.bottom > 0;
+        // Check the dark section against the line where the nav links sit, not the very top of the screen.
+        const links = navLinksRef.current?.getBoundingClientRect();
+        const navLineY = links && links.height > 0 ? links.top + links.height / 2 : 136;
+        overExpertise = rect.top < navLineY && rect.bottom > navLineY;
       }
       setScrolled(!overHero);
       setNavOnDark(overHero || overExpertise);
       setLogoOnDark(overExpertise);
     };
     window.addEventListener("scroll", handleScroll);
+    handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -678,7 +683,7 @@ function LandingPage() {
           </Link>
         </motion.div>
 
-        <div className="hidden md:flex gap-12 text-xs uppercase tracking-[0.2em]" style={navOnDark && !scrolled ? { textShadow: "0 1px 8px rgba(0,0,0,0.8)" } : undefined}>
+        <div ref={navLinksRef} className="hidden md:flex gap-12 text-xs uppercase tracking-[0.2em]" style={navOnDark && !scrolled ? { textShadow: "0 1px 8px rgba(0,0,0,0.8)" } : undefined}>
           <a href="#about" className="hover:text-accent transition-colors">About</a>
           <a href="#work" className="hover:text-accent transition-colors">Work</a>
           <Link to="/explorations" className="hover:text-accent transition-colors">Exploration</Link>
@@ -858,7 +863,7 @@ function LandingPage() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-32 px-6 md:px-24 bg-bg">
+      <section id="contact" className="py-32 px-6 md:px-24 bg-bg scroll-mt-24">
         <div className="max-w-7xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
