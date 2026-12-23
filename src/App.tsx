@@ -69,26 +69,6 @@ const PROJECTS = [
       { label: "Year", value: "Spring 2026" }
     ]
   },
-  {
-    id: 3,
-    title: "Spinora Lamp Design",
-    category: "Product Design",
-    year: "Fall 2024",
-    images: [
-      "/images/spinora-lamp-model.png",
-      "/images/spinora-view-2.png",
-      "/images/spinora-view-5.png",
-      "/images/spinora-exploded-axon.png"
-    ],
-    imageTypes: ["Physical Model", "Front Elevation", "Axonometric", "Exploded Axonometric"],
-    description: "The Spinora Lamp is a Bachatera that draws energy from its core to radiate light outward to the pulsing rhythmic beat of Bachata. The 3-lobed figure maintains stability while in motion and contains muscle lines representing full body engagement throughout the dance. The Spinora Lamp conceptualizes the contrast and harmony of light and shadow from various perspectives.",
-    specs: [
-      { label: "Location", value: "College Park, MD" },
-      { label: "Type", value: "Lamp" },
-      { label: "Materials", value: "(PLA), 3D Printed" },
-      { label: "Year", value: "Fall 2024" }
-    ]
-  },
 ];
 
 type Project = typeof PROJECTS[0];
@@ -449,6 +429,26 @@ function Resume() {
 const SKETCHES: { src: string; title: string }[] = [];
 
 const EXPLORATIONS: Project[] = [
+  {
+    id: 2,
+    title: "Spinora Lamp Design",
+    category: "Product Design",
+    year: "Fall 2024",
+    images: [
+      "/images/spinora-lamp-model.png",
+      "/images/spinora-view-2.png",
+      "/images/spinora-view-5.png",
+      "/images/spinora-exploded-axon.png"
+    ],
+    imageTypes: ["Physical Model", "Front Elevation", "Axonometric", "Exploded Axonometric"],
+    description: "The Spinora Lamp is a Bachatera that draws energy from its core to radiate light outward to the pulsing rhythmic beat of Bachata. The 3-lobed figure maintains stability while in motion and contains muscle lines representing full body engagement throughout the dance. The Spinora Lamp conceptualizes the contrast and harmony of light and shadow from various perspectives.",
+    specs: [
+      { label: "Location", value: "College Park, MD" },
+      { label: "Type", value: "Lamp" },
+      { label: "Materials", value: "(PLA), 3D Printed" },
+      { label: "Year", value: "Fall 2024" }
+    ]
+  },
   {
     id: 1,
     title: "Coil Corrector",
