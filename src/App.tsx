@@ -685,7 +685,7 @@ function LandingPage() {
 
         <div ref={navLinksRef} className="hidden md:flex gap-12 text-xs uppercase tracking-[0.2em]" style={navOnDark && !scrolled ? { textShadow: "0 1px 8px rgba(0,0,0,0.8)" } : undefined}>
           <a href="#about" className="hover:text-accent transition-colors">About</a>
-          <a href="#work" className="hover:text-accent transition-colors">Work</a>
+          <a href="#work" className="hover:text-accent transition-colors">Projects</a>
           <Link to="/explorations" className="hover:text-accent transition-colors">Exploration</Link>
           <Link to="/artwork" className="hover:text-accent transition-colors">Artwork</Link>
           <Link to="/resume" className="hover:text-accent transition-colors">Resume</Link>
@@ -707,7 +707,7 @@ function LandingPage() {
           animate={{ opacity: 1 }}
           className="fixed inset-0 bg-bg z-40 flex flex-col items-center justify-center gap-8 text-3xl font-serif"
         >
-          <a href="#work" onClick={() => setIsMenuOpen(false)}>Work</a>
+          <a href="#work" onClick={() => setIsMenuOpen(false)}>Projects</a>
           <a href="#about" onClick={() => setIsMenuOpen(false)}>About</a>
           <Link to="/explorations" onClick={() => setIsMenuOpen(false)}>Exploration</Link>
           <Link to="/artwork" onClick={() => setIsMenuOpen(false)}>Artwork</Link>
